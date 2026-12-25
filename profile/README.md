@@ -27,21 +27,39 @@ Nova is a collection of Go modules maintained by Wanxiang Blockchain. Install ea
 | [nova-captcha](https://github.com/wxblockchain/nova-captcha) | 接入图形、滑块和通知验证码 | Image, slider and notification verification |
 | [nova-common](https://github.com/wxblockchain/nova-common) | 复用请求、响应和错误码类型 | Shared types, error codes and utilities |
 
+### 安装与升级 · Installation and upgrades
+
+在项目中按需安装。下表列出使用 `github.com/wxblockchain` 路径的首批稳定版本。迁移旧项目时，请同步更新源代码中的 Nova 导入路径和版本，运行 `go mod tidy` 后重新编译。
+
+Install only the packages you need. For an existing project, update Nova imports and versions together, then run `go mod tidy` and rebuild. Earlier tags retain their original module paths.
+
+| 包路径 · Package | 版本 · Version |
+| --- | --- |
+| `github.com/wxblockchain/nova-log/pkg/nlog` | [v0.1.1](https://github.com/wxblockchain/nova-log/releases/tag/v0.1.1) |
+| `github.com/wxblockchain/nova-trace/pkg/ntrace` | [v0.1.1](https://github.com/wxblockchain/nova-trace/releases/tag/v0.1.1) |
+| `github.com/wxblockchain/nova-cache/cache` | [v0.2.1](https://github.com/wxblockchain/nova-cache/releases/tag/v0.2.1) |
+| `github.com/wxblockchain/nova-oss/pkg/wos` | [v0.1.1](https://github.com/wxblockchain/nova-oss/releases/tag/v0.1.1) |
+| `github.com/wxblockchain/nova-snowflake/snowflake` | [v1.0.1](https://github.com/wxblockchain/nova-snowflake/releases/tag/v1.0.1) |
+| `github.com/wxblockchain/nova-orm/pkg/orm/plugin` | [v1.0.2](https://github.com/wxblockchain/nova-orm/releases/tag/v1.0.2) |
+| `github.com/wxblockchain/nova-captcha/captcha` | [v0.1.1](https://github.com/wxblockchain/nova-captcha/releases/tag/v0.1.1) |
+| `github.com/wxblockchain/nova-common/tea` | [v0.6.1](https://github.com/wxblockchain/nova-common/releases/tag/v0.6.1) |
+
+使用 v0 插件的项目请搭配 `nova-orm/orm/plugin@v0.1.1` 和 `nova-snowflake/snowflake@v0.2.1`。
+For the v0 ORM plugin, pin both v0 modules as a pair.
+
 ### 试用结构化日志 · Try structured logging
 
 在 Go 模块中安装日志包，或直接查看[完整示例](https://github.com/wxblockchain/nova-log/blob/main/examples/main.go)。
 Run this command in a Go module, then use the snippet in your Go program.
 
-> 已发布版本沿用原 Go 模块路径。请按示例导入。 / Published versions retain their original Go module paths. Use the import path shown below.
-
 ```sh
-go get github.com/china-wanxiang-blockchain/nova-log/pkg/nlog@v0.1.0
+go get github.com/wxblockchain/nova-log/pkg/nlog@v0.1.1
 ```
 
 ```go
 package main
 
-import "github.com/china-wanxiang-blockchain/nova-log/pkg/nlog"
+import "github.com/wxblockchain/nova-log/pkg/nlog"
 
 func main() {
     cfg := nlog.DefaultConfig()
