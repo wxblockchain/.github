@@ -1,6 +1,6 @@
 # 参与贡献 · Contributing
 
-欢迎使用中文或英文提交问题、示例和代码。请在对应模块的仓库中参与讨论。安全问题请按[安全指南](https://github.com/china-wanxiang-blockchain/.github/blob/main/SECURITY.md)私下报告。
+欢迎使用中文或英文提交问题、示例和代码。请在对应模块的仓库中参与讨论。安全问题请按[安全指南](https://github.com/wxblockchain/.github/blob/main/SECURITY.md)私下报告。
 
 ## 提交问题
 
@@ -15,7 +15,7 @@
 
 ## Working on a change
 
-Use Chinese or English in the affected repository. For vulnerabilities, follow our [security policy](https://github.com/china-wanxiang-blockchain/.github/blob/main/SECURITY.md).
+Use Chinese or English in the affected repository. For vulnerabilities, follow our [security policy](https://github.com/wxblockchain/.github/blob/main/SECURITY.md).
 
 - Search existing issues first. Include the module version, Go version, minimal reproduction, expected behavior and actual result. Redact secrets and personal data.
 - Fork the repository and branch from its default branch. Discuss compatibility changes before implementing them.
